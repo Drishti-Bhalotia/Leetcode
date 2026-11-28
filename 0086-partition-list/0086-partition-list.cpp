@@ -10,40 +10,42 @@
  */
 class Solution {
 public:
-    ListNode* partition(ListNode* head, int x) 
-    {
-        int n = 0;
-        ListNode* temp = head;
-        while(temp!=NULL)
-        {
-            n++;
-            temp = temp->next;
-        }
-        vector<int> vec(n);
-        vector<int> v;
-        temp = head;
-        for(int i=0; i<n; i++)
-        {
-            vec[i]=temp->val;
-            temp = temp->next;
-        }
-      for(int i=0;i<n;i++){
-        if(vec[i]<x){
-            v.push_back(vec[i]);
-        }
-      }
-       
-        for(int i=0;i<n;i++){
-        if(vec[i]>=x){
-            v.push_back(vec[i]);
-        }
-      }
-        temp = head;
-        for(int i=0; i<n; i++)
-        {
-            temp->val = v[i];
-            temp = temp->next;
-        }
-        return head;
+    ListNode* partition(ListNode* head, int x) {
+        ListNode*n1=NULL;
+        ListNode*temp=head;
+        while(temp!=NULL){
+            if(temp->val<x){
+                ListNode*k=new ListNode(temp->val);
+                if(n1==NULL){
+                    n1=k;
+                }
+                else{
+                    ListNode*curr=n1;
+                    while(curr->next!=NULL){
+                        curr=curr->next;
+                    }
+                    curr->next=k;
+                }//else close
+            }//if close
+            temp=temp->next;
+        }//while close
+        temp=head;
+        while(temp!=NULL){
+            if(temp->val>=x){
+                ListNode*k=new ListNode(temp->val);
+                if(n1==NULL){
+                    n1=k;
+                }
+                else{
+                    ListNode*curr=n1;
+                    while(curr->next!=NULL){
+                        curr=curr->next;
+                    }
+                    curr->next=k;
+                }//else close
+            }//if close
+            temp=temp->next;
+        }//while close
+        return n1;
     }
 };
