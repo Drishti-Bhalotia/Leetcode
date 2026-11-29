@@ -33,6 +33,7 @@
 | ------- |
 | [0015-3sum](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0016-3sum-closest) |
+| [0048-rotate-image](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0048-rotate-image) |
 | [0287-find-the-duplicate-number](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0324-wiggle-sort-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0324-wiggle-sort-ii) |
@@ -136,6 +137,7 @@
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0007-reverse-integer) |
+| [0048-rotate-image](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0048-rotate-image) |
 | [0067-add-binary](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0067-add-binary) |
 | [0445-add-two-numbers-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -290,6 +292,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0048-rotate-image) |
 | [1572-matrix-diagonal-sum](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [3033-modify-the-matrix](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3033-modify-the-matrix) |
 ## Data Stream
