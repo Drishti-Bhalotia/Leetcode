@@ -5,13 +5,29 @@ class Solution(object):
         :type target: int
         :rtype: bool
         """
-        i=0
-        
-        while i<len(matrix):
-         j=0
-         while j<len(matrix[i]) and matrix[i][j]<target:
-          j+=1 
-         if j < len(matrix[i]) and matrix[i][j] == target:
-           return True
-         i+=1
-        return False 
+class Solution(object):
+    def searchMatrix(self, matrix, target):
+
+        i = 0
+
+        while i < len(matrix):
+
+            low = 0
+            high = len(matrix[i])-1
+
+            while low <= high:
+
+                mid = (low+high)//2
+
+                if matrix[i][mid] == target:
+                    return True
+
+                elif matrix[i][mid] < target:
+                    low = mid+1
+
+                else:
+                    high = mid-1
+
+            i += 1
+
+        return False
