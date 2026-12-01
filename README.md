@@ -47,6 +47,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0705-design-hashset](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0706-design-hashmap) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1046-last-stone-weight](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1046-last-stone-weight) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -273,6 +274,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1201-ugly-number-iii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Number Theory
@@ -351,4 +353,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1201-ugly-number-iii) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
