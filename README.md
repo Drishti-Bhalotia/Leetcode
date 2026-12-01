@@ -168,6 +168,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1518-water-bottles](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1518-water-bottles) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3280-convert-date-to-binary](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3280-convert-date-to-binary) |
 | [3360-stone-removal-game](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3360-stone-removal-game) |
@@ -249,6 +250,7 @@
 |  |
 | ------- |
 | [0593-valid-square](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0593-valid-square) |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 ## Divide and Conquer
 |  |
 | ------- |
