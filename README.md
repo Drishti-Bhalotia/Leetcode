@@ -64,6 +64,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1470-shuffle-the-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1470-shuffle-the-array) |
 | [1572-matrix-diagonal-sum](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1572-matrix-diagonal-sum) |
+| [1670-design-front-middle-back-queue](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 | [1854-maximum-population-year](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1854-maximum-population-year) |
 | [1929-concatenation-of-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1929-concatenation-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
@@ -225,6 +226,7 @@
 | [0705-design-hashset](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0706-design-hashmap) |
 | [1669-merge-in-between-linked-lists](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1669-merge-in-between-linked-lists) |
+| [1670-design-front-middle-back-queue](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
@@ -289,6 +291,7 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [1670-design-front-middle-back-queue](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 ## Binary Search
 |  |
 | ------- |
@@ -335,6 +338,7 @@
 | [0729-my-calendar-i](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0729-my-calendar-i) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
+| [1670-design-front-middle-back-queue](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -354,6 +358,7 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1670-design-front-middle-back-queue](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 ## Recursion
 |  |
 | ------- |
@@ -400,4 +405,8 @@
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0739-daily-temperatures) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1670-design-front-middle-back-queue](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 <!---LeetCode Topics End-->
