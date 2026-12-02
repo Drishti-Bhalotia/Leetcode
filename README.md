@@ -171,6 +171,7 @@
 | [0048-rotate-image](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0048-rotate-image) |
 | [0067-add-binary](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0067-add-binary) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0382-linked-list-random-node](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0382-linked-list-random-node) |
 | [0445-add-two-numbers-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -226,6 +227,7 @@
 | [0092-reverse-linked-list-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0092-reverse-linked-list-ii) |
 | [0142-linked-list-cycle-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0143-reorder-list) |
+| [0382-linked-list-random-node](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0382-linked-list-random-node) |
 | [0445-add-two-numbers-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0641-design-circular-deque](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0641-design-circular-deque) |
 | [0705-design-hashset](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0705-design-hashset) |
@@ -422,4 +424,12 @@
 |  |
 | ------- |
 | [1670-design-front-middle-back-queue](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1670-design-front-middle-back-queue) |
+## Reservoir Sampling
+|  |
+| ------- |
+| [0382-linked-list-random-node](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0382-linked-list-random-node) |
+## Randomized
+|  |
+| ------- |
+| [0382-linked-list-random-node](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0382-linked-list-random-node) |
 <!---LeetCode Topics End-->
