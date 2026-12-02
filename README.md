@@ -48,6 +48,7 @@
 | [0485-max-consecutive-ones](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0641-design-circular-deque](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0641-design-circular-deque) |
 | [0705-design-hashset](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0706-design-hashmap) |
 | [0713-subarray-product-less-than-k](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0713-subarray-product-less-than-k) |
@@ -226,6 +227,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0143-reorder-list) |
 | [0445-add-two-numbers-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0445-add-two-numbers-ii) |
+| [0641-design-circular-deque](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0641-design-circular-deque) |
 | [0705-design-hashset](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0706-design-hashmap) |
 | [1669-merge-in-between-linked-lists](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1669-merge-in-between-linked-lists) |
@@ -298,6 +300,7 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0641-design-circular-deque](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0641-design-circular-deque) |
 | [1670-design-front-middle-back-queue](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 ## Binary Search
 |  |
@@ -340,6 +343,7 @@
 | ------- |
 | [0155-min-stack](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0155-min-stack) |
 | [0303-range-sum-query-immutable](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0303-range-sum-query-immutable) |
+| [0641-design-circular-deque](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0641-design-circular-deque) |
 | [0705-design-hashset](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0706-design-hashmap) |
 | [0729-my-calendar-i](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0729-my-calendar-i) |
