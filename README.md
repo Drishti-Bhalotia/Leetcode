@@ -55,6 +55,7 @@
 | [0713-subarray-product-less-than-k](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0729-my-calendar-i](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0729-my-calendar-i) |
 | [0739-daily-temperatures](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0739-daily-temperatures) |
+| [0832-flipping-an-image](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0832-flipping-an-image) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0941-valid-mountain-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0941-valid-mountain-array) |
 | [1046-last-stone-weight](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1046-last-stone-weight) |
@@ -108,6 +109,7 @@
 | [0443-string-compression](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0680-valid-palindrome-ii) |
+| [0832-flipping-an-image](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0832-flipping-an-image) |
 | [1089-duplicate-zeros](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1089-duplicate-zeros) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
@@ -206,6 +208,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0067-add-binary) |
+| [0832-flipping-an-image](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0832-flipping-an-image) |
 | [1006-clumsy-factorial](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1006-clumsy-factorial) |
 | [1518-water-bottles](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1518-water-bottles) |
 | [1929-concatenation-of-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1929-concatenation-of-array) |
@@ -267,6 +270,7 @@
 | [0191-number-of-1-bits](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0287-find-the-duplicate-number](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0476-number-complement](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0476-number-complement) |
+| [0832-flipping-an-image](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0832-flipping-an-image) |
 | [0868-binary-gap](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0868-binary-gap) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
@@ -367,6 +371,7 @@
 | [0048-rotate-image](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0832-flipping-an-image](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0832-flipping-an-image) |
 | [1572-matrix-diagonal-sum](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [3033-modify-the-matrix](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3033-modify-the-matrix) |
