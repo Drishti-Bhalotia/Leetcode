@@ -229,6 +229,7 @@
 | [1670-design-front-middle-back-queue](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2487-remove-nodes-from-linked-list](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Stack
 |  |
@@ -241,6 +242,7 @@
 | [0739-daily-temperatures](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0739-daily-temperatures) |
 | [1006-clumsy-factorial](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1006-clumsy-factorial) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2487-remove-nodes-from-linked-list](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Dynamic Programming
 |  |
@@ -363,6 +365,7 @@
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0143-reorder-list) |
+| [2487-remove-nodes-from-linked-list](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 ## Hash Function
 |  |
 | ------- |
@@ -405,6 +408,7 @@
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0739-daily-temperatures) |
+| [2487-remove-nodes-from-linked-list](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 ## Doubly-Linked List
 |  |
 | ------- |
