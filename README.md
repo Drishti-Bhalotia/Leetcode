@@ -59,6 +59,7 @@
 | [0832-flipping-an-image](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0832-flipping-an-image) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0860-lemonade-change](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0860-lemonade-change) |
+| [0912-sort-an-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0912-sort-an-array) |
 | [0941-valid-mountain-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0941-valid-mountain-array) |
 | [1046-last-stone-weight](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1046-last-stone-weight) |
 | [1089-duplicate-zeros](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1089-duplicate-zeros) |
@@ -127,6 +128,7 @@
 | [0179-largest-number](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0179-largest-number) |
 | [0324-wiggle-sort-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0324-wiggle-sort-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0912-sort-an-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0912-sort-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2164-sort-even-and-odd-indices-independently) |
@@ -298,15 +300,18 @@
 | [0191-number-of-1-bits](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0324-wiggle-sort-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0324-wiggle-sort-ii) |
+| [0912-sort-an-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0023-merge-k-sorted-lists) |
+| [0912-sort-an-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0912-sort-an-array) |
 | [1046-last-stone-weight](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1046-last-stone-weight) |
 ## Merge Sort
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0023-merge-k-sorted-lists) |
+| [0912-sort-an-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0912-sort-an-array) |
 ## Tournament Sort
 |  |
 | ------- |
@@ -448,4 +453,16 @@
 |  |
 | ------- |
 | [0382-linked-list-random-node](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0382-linked-list-random-node) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
