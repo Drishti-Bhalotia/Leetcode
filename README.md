@@ -50,6 +50,7 @@
 | [0496-next-greater-element-i](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0641-design-circular-deque](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0641-design-circular-deque) |
+| [0704-binary-search](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0706-design-hashmap) |
 | [0713-subarray-product-less-than-k](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0713-subarray-product-less-than-k) |
@@ -323,6 +324,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0704-binary-search](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0729-my-calendar-i](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0729-my-calendar-i) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
