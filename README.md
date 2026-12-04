@@ -4,6 +4,7 @@
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0067-add-binary) |
 | [0151-reverse-words-in-a-string](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0179-largest-number](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0179-largest-number) |
@@ -38,6 +39,7 @@
 | [0015-3sum](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0016-3sum-closest) |
 | [0048-rotate-image](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0162-find-peak-element](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0162-find-peak-element) |
@@ -128,6 +130,7 @@
 | ------- |
 | [0015-3sum](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0016-3sum-closest) |
+| [0049-group-anagrams](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0049-group-anagrams) |
 | [0179-largest-number](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0179-largest-number) |
 | [0324-wiggle-sort-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0324-wiggle-sort-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -145,6 +148,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0142-linked-list-cycle-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
