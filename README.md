@@ -215,6 +215,7 @@
 | [1344-angle-between-hands-of-a-clock](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1518-water-bottles](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1518-water-bottles) |
+| [1641-count-sorted-vowel-strings](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1641-count-sorted-vowel-strings) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
@@ -297,6 +298,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [1641-count-sorted-vowel-strings](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1641-count-sorted-vowel-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Bit Manipulation
@@ -442,6 +444,7 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1201-ugly-number-iii) |
+| [1641-count-sorted-vowel-strings](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1641-count-sorted-vowel-strings) |
 ## Least Common Multiple
 |  |
 | ------- |
