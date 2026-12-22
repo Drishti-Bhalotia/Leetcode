@@ -207,6 +207,7 @@
 | [0048-rotate-image](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0048-rotate-image) |
 | [0067-add-binary](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0067-add-binary) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0223-rectangle-area](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0223-rectangle-area) |
 | [0382-linked-list-random-node](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0382-linked-list-random-node) |
 | [0445-add-two-numbers-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -326,6 +327,7 @@
 ## Geometry
 |  |
 | ------- |
+| [0223-rectangle-area](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0223-rectangle-area) |
 | [0593-valid-square](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0593-valid-square) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 ## Divide and Conquer
