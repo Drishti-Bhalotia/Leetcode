@@ -43,6 +43,7 @@
 | [0016-3sum-closest](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0016-3sum-closest) |
 | [0048-rotate-image](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0162-find-peak-element](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0162-find-peak-element) |
@@ -141,6 +142,7 @@
 | [0015-3sum](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0056-merge-intervals) |
 | [0179-largest-number](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0179-largest-number) |
 | [0324-wiggle-sort-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0324-wiggle-sort-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -504,4 +506,8 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0912-sort-an-array) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
