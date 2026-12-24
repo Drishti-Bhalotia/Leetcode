@@ -209,6 +209,7 @@
 | [0067-add-binary](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0067-add-binary) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0223-rectangle-area](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0223-rectangle-area) |
+| [0319-bulb-switcher](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0319-bulb-switcher) |
 | [0382-linked-list-random-node](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0382-linked-list-random-node) |
 | [0445-add-two-numbers-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -516,4 +517,8 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0056-merge-intervals) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
