@@ -73,6 +73,7 @@
 | [0860-lemonade-change](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0860-lemonade-change) |
 | [0912-sort-an-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0912-sort-an-array) |
 | [0941-valid-mountain-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0941-valid-mountain-array) |
+| [0989-add-to-array-form-of-integer](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1046-last-stone-weight](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1046-last-stone-weight) |
 | [1089-duplicate-zeros](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1089-duplicate-zeros) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -216,6 +217,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0593-valid-square](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0593-valid-square) |
+| [0989-add-to-array-form-of-integer](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1006-clumsy-factorial](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1006-clumsy-factorial) |
 | [1201-ugly-number-iii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
