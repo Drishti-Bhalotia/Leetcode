@@ -35,6 +35,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3921-score-validator) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Array
@@ -241,6 +242,7 @@
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Greedy
 |  |
@@ -273,6 +275,7 @@
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3842-toggle-light-bulbs](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/Drishti-Bhalotia/Leetcode/tree/master/3921-score-validator) |
 ## Linked List
 |  |
